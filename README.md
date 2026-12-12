@@ -19,7 +19,7 @@ These results concern single-head CPU replay under a logical-read model, not mea
 
 - [Research paper (PDF)](paper.pdf)
 - [Research notebook](HashStrat.ipynb)
-- [Experimental summaries and figures](results.zip)
+- [Experimental summaries and figures](results/)
 - Presentation recording: to be added before submission.
 
 ## Reproduction
@@ -42,6 +42,6 @@ Restart the kernel and run all cells. Full mode downloads the GPT-2 (`openai-com
 
 Full mode uses 32 windows per model after skipping 12, eight hash seeds, 32 sampling repetitions, 40 synthetic instances per regime, and 10,000 bootstrap draws (base seed 622011). Results and figures are saved to a timestamped directory and ZIP.
 
-The original trace archive is not included. The supplied results ZIP contains summary tables, figures, run metadata and validation records from the reported experiments. Exact historical model and dataset revisions were not pinned, so newly captured traces may differ. See the run manifest for recorded software versions. The notebook is designed for cross-platform CPU execution; full reproduction on Windows and Linux has not been independently tested.
+The original trace archive is not included. The supplied results directory contains summary tables, figures, run metadata and validation records from the reported experiments. Exact historical model and dataset revisions were not pinned, so newly captured traces may differ. See the run manifest for recorded software versions. The notebook is designed for cross-platform CPU execution; full reproduction on Windows and Linux has not been independently tested.
 
 See the paper for mathematical analysis, limitations, and references.
