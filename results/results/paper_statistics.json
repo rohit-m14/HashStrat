@@ -1,0 +1,17 @@
+{
+  "instances": 1008,
+  "evaluations": 11109168,
+  "allocation_configs": 18432,
+  "variance_win_fraction": 0.9779188368055556,
+  "median_variance_ratio": 0.4002453759448541,
+  "mean_variance_ratio": 0.45290587082739303,
+  "median_oracle_overhead": 0.0273020575870353,
+  "exact_oracle_fraction": 0.3995225694444444,
+  "within_25pct_oracle": 0.9343532986111112,
+  "median_random_groups": 2.5280701754385966,
+  "median_proportional": 1.036357375833799,
+  "sparq_best_wins": 11,
+  "sparq_best_settings": 12,
+  "sparq_fixed_bootstrap_rmse_wins": 9,
+  "sparq_fixed_bootstrap_normalized_wins": 7
+}

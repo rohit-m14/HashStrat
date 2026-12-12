@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "checks": [
+    "independent proxy formula and Monte Carlo moments",
+    "core shrinkage formula, exact error identity and HT weights",
+    "budget and disjoint samples",
+    "shrinkage endpoints",
+    "uniform-tail parity",
+    "constant values",
+    "exhaustive HT unbiased totals and covariance",
+    "ratio identity and MSE bound",
+    "integer oracle",
+    "SparQ formula and full selection",
+    "MagicPIG inclusion probability and constant values"
+  ]
+}

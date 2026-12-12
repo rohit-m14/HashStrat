@@ -1,0 +1,7 @@
+{
+  "hh_expectation": true,
+  "positive_probabilities": true,
+  "proportional_counts": true,
+  "budget_and_head": true,
+  "weighted_ratio_and_shrinkage": true
+}

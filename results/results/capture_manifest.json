@@ -1,0 +1,40 @@
+[
+  {
+    "model": "openai-community/gpt2",
+    "revision": null,
+    "dataset": "roneneldan/TinyStories",
+    "split": "validation",
+    "story_count": 216,
+    "window_offset": 12,
+    "windows": 32,
+    "layers": [
+      0,
+      5,
+      11
+    ],
+    "heads": [
+      0,
+      6
+    ],
+    "score_query_scale": 1.0
+  },
+  {
+    "model": "EleutherAI/gpt-neo-125m",
+    "revision": null,
+    "dataset": "roneneldan/TinyStories",
+    "split": "validation",
+    "story_count": 216,
+    "window_offset": 12,
+    "windows": 32,
+    "layers": [
+      0,
+      6,
+      10
+    ],
+    "heads": [
+      0,
+      6
+    ],
+    "score_query_scale": 8.0
+  }
+]

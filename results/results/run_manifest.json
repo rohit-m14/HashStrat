@@ -1,0 +1,101 @@
+{
+  "mode": "full",
+  "reps": 32,
+  "hash_seeds": 8,
+  "windows_per_model": 32,
+  "window_offset": 12,
+  "synthetic_instances_per_regime": 40,
+  "bootstrap_reps": 10000,
+  "policies": {
+    "16": {
+      "bits": 64,
+      "head_fraction": 0.75,
+      "shrinkage": 0.25
+    },
+    "8": {
+      "bits": 128,
+      "head_fraction": 0.75,
+      "shrinkage": 0.25
+    },
+    "4": {
+      "bits": 128,
+      "head_fraction": 0.75,
+      "shrinkage": 0.5
+    }
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "torch": "2.15.0",
+    "transformers": "5.27.1",
+    "datasets": "5.2.0"
+  },
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "trace_source": "hashstrat_validation_offset12_windows32.zip",
+  "seed": 622011,
+  "magicpig_configs": [
+    [
+      8,
+      12
+    ],
+    [
+      8,
+      24
+    ],
+    [
+      8,
+      32
+    ],
+    [
+      8,
+      48
+    ],
+    [
+      8,
+      64
+    ],
+    [
+      8,
+      90
+    ],
+    [
+      8,
+      110
+    ],
+    [
+      8,
+      120
+    ],
+    [
+      8,
+      150
+    ],
+    [
+      8,
+      220
+    ],
+    [
+      10,
+      220
+    ]
+  ],
+  "magicpig_hash_seeds": 8,
+  "magicpig_static": [
+    4,
+    24
+  ],
+  "sparq_rank_grid": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "trace_case": "replay",
+  "sampling_controls": [
+    "proportional_srs",
+    "proxy_hansen_hurwitz_wr"
+  ],
+  "baseline_notes": "SparQ and MagicPIG single-head algorithm references, not official systems; RaBitQ and vAttention adaptations excluded. Logical reads, not measured device traffic."
+}
