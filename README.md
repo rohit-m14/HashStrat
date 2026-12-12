@@ -20,7 +20,7 @@ These results concern single-head CPU replay under a logical-read model, not mea
 - [Research paper (PDF)](paper.pdf)
 - [Research notebook](HashStrat.ipynb)
 - [Experimental summaries and figures](results/)
-- Presentation recording: to be added before submission.
+- [Presentation recording (RPI Box)](https://rpi.box.com/s/t9y4hrx48s7rcc7wlfyniwnjlpamco6r)
 
 ## Reproduction
 
